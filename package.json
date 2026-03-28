@@ -1,5 +1,5 @@
 {
-  "name": "rutas",
+  "name": "rutas-protegidas",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -9,14 +9,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.2.1",
-    "axios": "^1.13.5",
-    "tailwindcss": "^4.2.1",
+    "@supabase/supabase-js": "^2.100.1",
+    "pinia": "^3.0.4",
     "vue": "^3.5.29",
     "vue-router": "^5.0.3"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.4",
+    "@vitejs/plugin-vue-jsx": "^5.1.4",
     "vite": "^7.3.1",
     "vite-plugin-vue-devtools": "^8.0.6"
   },
